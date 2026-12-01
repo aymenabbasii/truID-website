@@ -152,6 +152,18 @@ export default function Footer() {
 							<li className="flex items-start gap-2">
 								<MapPin className="w-4 h-4 text-gray-800 mt-1 shrink-0" />
 								<span className="text-gray-800">
+									<span className="block font-semibold">Corporate Office</span>
+									Office no. 923 & 924, 9th Floor,
+									<br />
+									Pakland Tower-1, New Blue Area,
+									<br />
+									Islamabad, Pakistan
+								</span>
+							</li>
+							<li className="flex items-start gap-2">
+								<MapPin className="w-4 h-4 text-gray-800 mt-1 shrink-0" />
+								<span className="text-gray-800">
+									<span className="block font-semibold">R&D Office</span>
 									Office no. 3201-3202,
 									<br />
 									NSTP, NUST, H-12,

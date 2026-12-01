@@ -92,8 +92,21 @@ export default function MapArea() {
 												/>
 											</svg>
 										</div>
-										<div>
+										<div className="space-y-2">
 											<h4 className="text-xs md:text-sm font-medium text-gray-900">
+												<span className="block font-semibold">
+													Corporate Office
+												</span>
+												<span className="font-normal">
+													Office no. 923 & 924, 9th Floor,
+													<br />
+													Pakland Tower-1, New Blue Area,
+													<br />
+												</span>
+												Islamabad, Pakistan
+											</h4>
+											<h4 className="text-xs md:text-sm font-medium text-gray-900">
+												<span className="block font-semibold">R&D Office</span>
 												<span className="font-normal">
 													Office no. 3201-3202,
 													<br />
